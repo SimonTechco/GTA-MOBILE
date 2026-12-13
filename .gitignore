@@ -3,3 +3,6 @@
 /android/
 *.keystore
 transcript.txt
+My_Game.keystore
+*.jks
+*.keystore
